@@ -1,0 +1,280 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background:black;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+
+.container {
+    text-align: center;
+}
+
+.envelope {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.envelope .heart {
+  font-size: 200px;
+}
+
+
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.letter {
+    display: none;
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 600px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    animation: fadeIn 2s forwards;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #ff4b5c;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff1e40;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.8); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+/* corazones */
+
+.hearts span {
+    position: absolute;
+    font-size: 30px;
+    animation: fall 5s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(-100px); opacity: 1; }
+    100% { transform: translateY(100vh); opacity: 0; }
+}
+
+
+/* FUEGOS ARTIFICIALES */
+
+.firework {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    border-radius: 10%;
+    animation: explode 2s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+    100% {
+        transform: scale(15);
+        opacity: 0;
+    }
+}
+
+
+
+/* JUEGO */
+
+.game {
+  display: none;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.heart-area {
+  position: relative;
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.2);
+}
+
+.heart {
+  position: absolute;
+  top: -30px;
+  font-size: 28px;
+  cursor: pointer;
+  animation: fallHeart linear forwards;
+}
+
+@keyframes fallHeart {
+  to {
+    transform: translateY(330px);
+  }
+}
+
+
+/* CIELO ESTRELLADO */
+
+.stars span {
+    position: absolute;
+    width: 4px;
+    height: 6px;
+    background: white;
+    border-radius: 70%;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    from { opacity: 0.2; }
+    to { opacity: 1; }
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.marco {
+  background: rgb(206, 82, 185);
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.marco:hover {
+  transform: scale(1.08) rotate(2deg);
+}
+
+.marco img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@keyframes flotar {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.marco {
+  animation: flotar 3s ease-in-out infinite;
+}
+
+.final-scene {
+  position: fixed;
+  inset: 0;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 999;
+  animation: fadeIn 2s ease forwards;
+}
+
+.sunset {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+    #ff758f,
+    #ffb3c1,
+    #ffd6a5,
+    #fff1c1);
+  z-index: -1;
+}
+
+.bouquet {
+  font-size: 70px;
+  animation: float 3s ease-in-out infinite;
+}
+
+.love-text {
+  font-size: 36px;
+  color: white;
+  text-shadow: 0 0 20px rgba(255,0,100,0.8);
+  margin-top: 15px;
+  animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes glow {
+  from { opacity: 0.7; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.tulip-frame {
+  width: 220px;
+  height: 260px;
+  background: white;
+  padding: 10px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: float 3s ease-in-out infinite;
+}
+
+.tulip-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.petals {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.petal {
+  position: absolute;
+  top: -20px;
+  font-size: 20px;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(360deg);
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para ti ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="stars" id="stars"></div>
+<audio id="music" src="assets/musica.mp3"></audio>
+
+<div class="container">
+
+    <div class="envelope" id="envelope">
+        <div class="flap"></div>
+        <div class="heart">❤️</div>
+    </div>
+
+    <div class="letter" id="letter">
+        <h2>Para <span id="name"></span> ❤️</h2>
+        <p id="counter"></p>
+        <p id="message"></p>
+
+        <div class="galeria">
+  <div class="marco">
+    <img src="assets/foto1.jpg" alt="foto1">
+  </div>
+
+  <div class="marco">
+    <img src="assets/foto2.jpg" alt="foto2">
+  </div>
+
+  <div class="marco">
+    <img src="assets/foto3.jpg" alt="foto3">
+  </div>
+</div>
+
+
+        <button onclick="startGame()">Juego sorpresa 🎮</button>
+        <button id="finalBtn" onclick="showFinalScene()" style="display:none;">
+  Última sorpresa 💐
+</button>
+
+
+    </div>
+
+</div>
+
+<div class="hearts"></div>
+<div class="confetti" id="confetti"></div>
+
+<!-- JUEGO -->
+<div class="game" id="game">
+  <p>Atrapa 10 corazones 💖</p>
+  <p>Puntos: <span id="score">0</span></p>
+  <div class="heart-area" id="heartArea"></div>
+</div>
+
+
+<script src="script.js"></script>
+
+<div class="final-scene" id="finalScene">
+
+  <div class="sunset"></div>
+
+  <div class="petals" id="petals"></div>
+  <div class="tulip-frame">
+    <img src="assets/tulipanes.jpg" alt="Ramo de tulipanes">
+  </div>
+
+  <h1 class="love-text">Te amo y mucho mi niña preciosa 💖dejame ser el que te vuelva a enamorar como la primera ves </h1>
+
+</div>
+
+
+</body>
+</html>
